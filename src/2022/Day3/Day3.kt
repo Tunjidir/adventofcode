@@ -1,4 +1,7 @@
-import java.nio.charset.Charset
+package `2022`.Day3
+
+import readInput
+import kotlin.text.iterator
 
 fun main() {
     fun valueOfChar(char: Char): Int {
@@ -14,7 +17,7 @@ fun main() {
         var set1: Set<Char>
         var set2: Set<Char>
 
-        readInput("input.txt").forEach {
+        readInput("2022/Day3/input.txt").forEach {
             val first = it.substring(0, it.length / 2)
             val second = it.substring(it.length / 2)
             set1 = first.toCharArray().toMutableSet()
@@ -29,7 +32,7 @@ fun main() {
 
     fun second() {
         var result = 0
-        val lines = readInput("input.txt")
+        val lines = readInput("2022/Day3/input.txt")
         for (line in lines.windowed(3, 3)) {
             val (first, second, third) = line
 

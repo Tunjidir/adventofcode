@@ -1,9 +1,13 @@
+package `2022`.Day5
+
+import inputFile
+
 import java.io.File
 
 fun main() {
     fun reorder(retainOrder: Boolean) {
 
-        File("input.txt").useLines { lineSequence ->
+        inputFile("2022/Day5/input.txt").useLines { lineSequence ->
             val lines = lineSequence.iterator()
             val entries = mutableListOf<ArrayDeque<Char>>()
             for (line in lines) {

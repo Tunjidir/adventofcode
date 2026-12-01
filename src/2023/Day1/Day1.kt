@@ -1,10 +1,14 @@
+package `2023`.Day1
+
+import readInput
+
 import java.io.File
 
 fun main() {
 
     fun getCalibrationPart1(): Int {
         var result = 0
-        readInput("input.txt").forEach {
+        readInput("2023/Day1/input.txt").forEach {
             val digits = it.replace("[^0-9]".toRegex(), "")
             val firstAndLast = "${digits[0]}${digits[digits.length - 1]}"
             result += firstAndLast.toInt()
@@ -13,7 +17,7 @@ fun main() {
     }
 
     fun getCalibrationPart2() {
-        val input = readInput("input.txt")
+        val input = readInput("2023/Day1/input.txt")
         val digits = listOf("", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine")
         val sum = input.sumOf { s ->
             val d = buildString {

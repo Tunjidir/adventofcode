@@ -1,4 +1,6 @@
+package `2022`.Day6
 
+import inputFile
 
 import java.io.File
 
@@ -8,7 +10,7 @@ fun main() {
 //set of characters.
     fun first() {
 
-        File("input.txt").useLines {
+        inputFile("2022/Day6/input.txt").useLines {
             val input = it.first().toString()
             for (index in 0..input.length - 4) {
                 val char = input.substring(index, index + 4)
@@ -22,7 +24,7 @@ fun main() {
     }
 
     fun second() {
-        File("input.txt").useLines {
+        inputFile("2022/Day6/input.txt").useLines {
             val input = it.first().toString()
             for (index in 0..input.length - 14) {
                 val char = input.substring(index, index + 14)

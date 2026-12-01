@@ -1,9 +1,13 @@
+package `2023`.Day2
+
+import readInput
+
 fun main() {
 
     fun part1() {
         val colors = listOf("red", "green", "blue")
         val numbers = listOf(12, 13, 14)
-        val input = readInput("input.txt")
+        val input = readInput("2023/Day2/input.txt")
         var id = 0
         var sum = 0
         for (w in input) {
@@ -27,7 +31,7 @@ fun main() {
 
     fun part2() {
         val colors = listOf("red", "green", "blue")
-        val input = readInput("input.txt")
+        val input = readInput("2023/Day2/input.txt")
         var id = 0
         var sum = 0L
         for (w in input) {

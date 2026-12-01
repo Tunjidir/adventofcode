@@ -1,3 +1,7 @@
+package `2022`.Day4
+
+import inputFile
+
 import java.io.File
 
 fun main () {
@@ -9,7 +13,7 @@ fun main () {
 
     fun first() {
         //return listOf<IntRange>([51..88, 52..87])
-        val inputRange = File("input.txt").readLines().map { line ->
+        val inputRange = inputFile("2022/Day4/input.txt").readLines().map { line ->
             line.split(",").map { range ->
                 val (start, end) = range.split("-").map(String::toInt)
                 start..end
@@ -21,7 +25,7 @@ fun main () {
 
 
     fun second() {
-        val inputRange = File("input.txt").readLines().map { line ->
+        val inputRange = inputFile("2022/Day4/input.txt").readLines().map { line ->
             line.split(",").map { range ->
                 val (start, end) = range.split("-").map(String::toInt)
                 start..end

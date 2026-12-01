@@ -1,8 +1,11 @@
+package `2023`.Day4
+
+import readInput
 
 fun main() {
 
     fun part() {
-        val input = readInput("input.txt")
+        val input = readInput("2023/Day4/input.txt")
         var result = 0
         input.forEach { card ->
             val str = card.substringAfter(":")
@@ -20,7 +23,7 @@ fun main() {
     }
 
     fun part2() {
-        val input = readInput("input.txt")
+        val input = readInput("2023/Day4/input.txt")
         val result = IntArray(input.size) { 1 }
         input.forEachIndexed { index, card ->
             val (winning, one) = card.substringAfter(":").split("|")

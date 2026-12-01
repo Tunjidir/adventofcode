@@ -1,10 +1,13 @@
+package `2022`.Day1
+
+import readInput
 
 fun main () {
     fun countingCalories() {
         val caloriesPerElf = mutableMapOf<Int, Int>()
         var numberOfElves = 1
         var calories  = 0;
-        readInput("input.txt").forEach {
+        readInput("2022/Day1/input.txt").forEach {
             if (it != "") {
                 calories += Integer.parseInt(it)
                 caloriesPerElf[numberOfElves] = calories
@@ -22,7 +25,7 @@ fun main () {
         val caloriesPerElf = mutableMapOf<Int, Int>()
         var numberOfElves = 1
         var calories  = 0;
-        readInput("input.txt").forEach {
+        readInput("2022/Day1/input.txt").forEach {
             if (it != "") {
                 calories += Integer.parseInt(it)
                 caloriesPerElf[numberOfElves] = calories

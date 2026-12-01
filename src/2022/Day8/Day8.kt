@@ -1,3 +1,7 @@
+package `2022`.Day8
+
+import inputFile
+
 import java.io.File
 
 fun main() {
@@ -138,7 +142,7 @@ fun main() {
     }
 
     fun buildGrid(): List<List<Int>> = buildList {
-        File("input.txt").forEachLine { add(it.map(Char::digitToInt)) }
+        inputFile("2022/Day8/input.txt").forEachLine { add(it.map(Char::digitToInt)) }
     }
 
     val grid = buildGrid()

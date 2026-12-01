@@ -1,4 +1,6 @@
+package `2022`.Day2
 
+import readInput
 
 fun main() {
     fun day1() {
@@ -6,7 +8,7 @@ fun main() {
         val wins = mapOf('A' to 'Y', 'B' to 'Z', 'C' to 'X')
         val lose = mapOf('A' to 'Z', 'B' to 'X', 'C' to 'Y')
         var result = 0
-        readInput("input.txt").forEach { it ->
+        readInput("2022/Day2/input.txt").forEach { it ->
             val (opponent, expectation) = it.split(" ").map { it[0] }
             result += when (expectation) {
                 lose[opponent] -> values.getValue(expectation)
@@ -23,7 +25,7 @@ fun main() {
         val wins = mapOf('A' to 'B', 'B' to 'C', 'C' to 'A')
         val lose = mapOf('A' to 'C', 'B' to 'A', 'C' to 'B')
         var result = 0
-        readInput("input.txt").forEach {
+        readInput("2022/Day2/input.txt").forEach {
             val (opponent, expectation) = it.split(" ").map { it[0] }
             result += when (expectation) {
                 'X' -> values.getValue(lose.getValue(opponent))

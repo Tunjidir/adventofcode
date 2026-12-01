@@ -1,12 +1,19 @@
+import java.io.File
 import java.math.BigInteger
 import java.security.MessageDigest
 import kotlin.io.path.Path
 import kotlin.io.path.readLines
 
 /**
- * Reads lines from the given input txt file.
+ * Resolves an input file relative to `src/`, e.g. `inputFile("2022/Day1/input.txt")`.
+ * Run configurations use the project root as the working directory.
  */
-fun readInput(name: String) = Path("src/$name.txt").readLines()
+fun inputFile(path: String) = File("src/$path")
+
+/**
+ * Reads lines from the given input file, relative to `src/`, e.g. `readInput("2022/Day1/input.txt")`.
+ */
+fun readInput(path: String) = Path("src/$path").readLines()
 
 /**
  * Converts string to md5 hash.

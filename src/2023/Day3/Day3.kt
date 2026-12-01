@@ -1,3 +1,7 @@
+package `2023`.Day3
+
+import readInput
+
 import java.io.File
 
 fun main() {
@@ -81,12 +85,9 @@ fun main() {
         return ret
     }
 
-    fun readInput(input: String): List<String> {
-        return File(input).readLines()
-    }
 
     // test if implementation meets criteria from the description, like:
-    val input = readInput("input.txt")
+    val input = readInput("2023/Day3/input.txt")
     println(part1(input))
     println(part2(input))
 }

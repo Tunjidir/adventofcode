@@ -1,3 +1,7 @@
+package `2022`.Day12
+
+import inputFile
+
 import java.io.File
 import java.util.*
 
@@ -54,7 +58,7 @@ fun buildGrid(): Grid {
     var end = Point(0, 0)
     var rowIndex = 0
     val grid = buildList {
-        File("input.txt").forEachLine { line ->
+        inputFile("2022/Day12/input.txt").forEachLine { line ->
             val row = line
                 .onEachIndexed { index, char -> if (char == 'S') start = Point(rowIndex, index) }
                 .onEachIndexed { index, char -> if (char == 'E') end = Point(rowIndex, index) }

@@ -1,3 +1,7 @@
+package `2022`.Day7
+
+import inputFile
+
 import java.io.File
 
 fun main() {
@@ -5,7 +9,7 @@ fun main() {
     fun traverseFilesAndDirectories(): Map<String, Int> {
         val map = hashMapOf("" to 0)
         var current = ""
-        File("input.txt").forEachLine { line ->
+        inputFile("2022/Day7/input.txt").forEachLine { line ->
             val split = line.split(" ")
             if (split[0] == "$") {
                 if (split[1] == "cd") {

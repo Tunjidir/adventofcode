@@ -1,3 +1,7 @@
+package `2022`.Day9
+
+import inputFile
+
 import java.io.File
 import kotlin.math.abs
 import kotlin.math.sign
@@ -13,7 +17,7 @@ fun solution(knotCount: Int) {
     val h = knots.first()
     val t = knots.last()
     grid[t[0]][t[1]] = true
-    File("input.txt").forEachLine { line ->
+    inputFile("2022/Day9/input.txt").forEachLine { line ->
         val (direction, count) = line.split(" ")
         repeat(count.toInt()) {
             when (direction) {

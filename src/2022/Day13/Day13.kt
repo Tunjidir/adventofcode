@@ -1,3 +1,7 @@
+package `2022`.Day13
+
+import inputFile
+
 import java.io.File
 
 fun main() {
@@ -37,7 +41,7 @@ fun part2(input: List<*>) {
 }
 
 fun parseInput(): List<*> = buildList {
-    File("input.txt").forEachLine { if (it.isNotEmpty()) add(parseLine(it)) }
+    inputFile("2022/Day13/input.txt").forEachLine { if (it.isNotEmpty()) add(parseLine(it)) }
 }
 
 fun parseLine(line: String): List<*> {

@@ -1,3 +1,7 @@
+package `2022`.Day11
+
+import inputFile
+
 import java.io.File
 
 fun main() {
@@ -22,7 +26,7 @@ fun solution(monkeys: List<Monkey>, rounds: Int, divisibleBy3: Boolean) {
 
 fun loadMonkeys(): List<Monkey> {
     val monkeys = mutableListOf<Monkey>()
-    File("input.txt").useLines { lineSequence ->
+    inputFile("2022/Day11/input.txt").useLines { lineSequence ->
         val lines = lineSequence.iterator()
         while (lines.hasNext()) {
             lines.next()

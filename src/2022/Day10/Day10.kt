@@ -1,3 +1,7 @@
+package `2022`.Day10
+
+import inputFile
+
 import java.io.File
 
 fun main() {
@@ -13,7 +17,7 @@ fun part1() {
         val interestingCycles = setOf(20, 60, 100, 140, 180, 220)
         if (cycle in interestingCycles) signalSums += cycle * value
     }
-    File("input.txt").forEachLine { line ->
+    inputFile("2022/Day10/input.txt").forEachLine { line ->
         val split = line.split(" ")
         cycle++
         checksum()
@@ -36,7 +40,7 @@ fun part2() {
         val x = index % 40
         crt[y][x] = if (x in value - 1..value + 1) '#' else ' '
     }
-    File("input.txt").forEachLine { line ->
+    inputFile("2022/Day10/input.txt").forEachLine { line ->
         val split = line.split(" ")
         cycle++
         display()
